@@ -30,9 +30,9 @@ opt.wrap = true
 
 -- ── Indentation ─────────────────────────────────────────────────────────────
 opt.expandtab = true -- spaces, not tabs
-opt.tabstop = 4
-opt.softtabstop = 4
-opt.shiftwidth = 4
+opt.tabstop = 2
+opt.softtabstop = 2
+opt.shiftwidth = 2
 opt.shiftround = true -- round indent to a multiple of shiftwidth
 opt.smartindent = true
 opt.breakindent = true -- wrapped lines keep their indent (if wrap is on)
