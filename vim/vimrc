@@ -43,3 +43,5 @@ packadd! comment
 packadd! editorconfig
 packadd! matchit
 packadd! cfilter
+
+runtime ftplugin/man.vim
