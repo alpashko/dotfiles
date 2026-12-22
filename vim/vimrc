@@ -31,3 +31,15 @@ augroup NetrwNoCursorline
   autocmd!
   autocmd FileType netrw setlocal nocursorline
 augroup END
+
+nnoremap Y  y$
+
+let g:hlyank_duration = 150
+highlight YankFlash ctermbg=Yellow ctermfg=Black guibg=#FFE066 guifg=#000000
+let g:hlyank_hlgroup = 'YankFlash'
+packadd! hlyank
+
+packadd! comment
+packadd! editorconfig
+packadd! matchit
+packadd! cfilter
