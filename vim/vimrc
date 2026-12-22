@@ -45,3 +45,5 @@ packadd! matchit
 packadd! cfilter
 
 runtime ftplugin/man.vim
+
+set laststatus=2
